@@ -13,4 +13,4 @@ How can I tell which version of the IFC file has been sent to me?
 
 What's the difference between a certified application and a compatible application?
 
-Can you see this test change?
+Can you see this test change? Yes
